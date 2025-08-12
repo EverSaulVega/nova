@@ -1,0 +1,599 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/*Inicio de nuestros estilos en el Body, CSS y configuraciones del cuerpo HTML*/
+#body{
+    max-width: 600px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: 86px 350px auto auto 100px;
+    grid-template-areas: "header" "nav" "main" "aside" "footer";
+    column-gap: 10;
+    row-gap: 10;
+}
+/*Terminan estilos en el Body*/
+
+/*Inician estilos en el Header*/
+#header{
+    grid-area: header;
+}
+/* Terminan estilos en el Header */
+
+/*Iniciamos estilos en el Nav y su contenido*/
+#nav{
+    grid-area: nav;
+}
+.d-block{
+    height: 350px;
+}
+.carousel__h5--text{
+    color: rgb(255, 255, 255);
+}
+.carousel__h5--text2{
+    color: black;
+}
+.active{
+    text-decoration: underline;
+}
+/*Terminan estilos en el NAV*/
+
+/*Inician estilos en el Main*/
+#main{
+    grid-area: main;
+}
+.card-body{
+    display: flex;
+    display: inline-block;
+    justify-items: center;
+
+}
+.main__cards{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+.main__contenedor--cards{
+    display: flex;
+    flex-flow: column;
+}
+.contenedor__card{
+    width: 250px;
+}
+.card-title{
+    text-align: center;
+}
+.card-text{
+    text-align: justify;
+}
+.main__titulos--contenedor{
+    display: flex;
+    justify-content: center;
+    margin: 50px;
+}
+.main__cita--contenedor{
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+}
+.main__contacto--form{
+    display: flex;
+    display: block;
+    align-items: center;
+}
+.contacto__texto{
+    background-color: rgba(95, 158, 160, 0.13);
+    text-align: justify;
+    padding: 10px;
+    font-size: 16px;
+}
+.fondo__contacto{
+    background-image: url('../assets/images/background__contactanos.png');
+    background-size: 600px 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fondo__contacto--text{
+    color: white;
+    font-size: 80px;
+    text-align: center;
+}
+.mb-3{
+    justify-content: center;
+    margin: 20px;
+
+}
+.form-control{
+    margin: 2%;
+    background-color: rgba(95, 158, 160, 0.13);
+}
+#exampleFormControlInput1{
+    width: 400px;
+}
+#exampleFormControlTextarea1{
+    width: 400px;
+}
+.contacto__option{
+    background-color: rgba(95, 158, 160, 0.13);
+    margin: 15px;
+    
+}
+/*Terminan estilos en el Main*/
+
+/*Inician estilos en Aside*/
+#aside{
+    grid-area: aside;
+    background-color: rgba(255, 255, 255, 0.507);
+    align-content: center;
+}
+.aside__contenedor{
+    border: solid white;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+    .aside__cita--contenedor{
+    width: 600px;
+    background-color: antiquewhite;
+    justify-content: center;
+}
+.aside__contenedor--logo{
+    width: 290px;
+    height: 400px;
+    margin: 5px;
+}
+.aside__contenedor--logo2{
+    width: 590px;
+    height: 400px;
+    margin: 5px;
+}
+aside h5 {
+    text-align: center;
+    margin: 10px;
+}
+.aside__text{
+    text-align: justify;
+    padding: 10px;
+}
+.aside__text2{
+    text-align: justify;
+    padding: 10px;
+    margin: 15px;
+}
+.aside__agenda--bg{
+    background-color:rgba(95, 158, 160, 0.13);
+    padding-bottom: 20px;
+}
+.aside__cita--text{
+    width: 600px;
+    padding: 0px 50px 30px;
+    text-align: center;
+    text-align: justify;
+    font-size: 30px;
+    font-style: italic;
+    font-family: fantasy;
+}
+.aside__cita--comillas{
+    display: flex; 
+    justify-content: center;
+    font-size: 100px;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100px;
+}
+.aside__cita__img{
+    width: 150px;
+}
+.cita__contenedor--maria{
+    display: flex; 
+    justify-content: center;
+}
+.contenedor__maria--text{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.aside__contenedor--preguntas{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    height: 300px;
+    background-image: url('../assets/images/asideOficinas.png');
+    background-size: 590px 300px;
+    margin-top: 20px;
+}
+.contenedor__preguntas{
+    font-size: 40px;
+    text-align: center;
+}
+.contenedor__preguntas--text{
+    width: 400px;
+    text-align: justify;
+    margin: 35px;
+}
+.aside__iframe{ /*Mapa desactivado por solicitud del cliente*/
+    display: flex;
+    border-radius: 50px;
+    width: 600px;
+    height: 200px;
+    margin-top: 20px;
+}
+.aside__iframe--flex{
+    display: flex;
+    justify-content: center;
+}
+
+/*Terminan estilos en Aside*/
+
+/*Inician estilos en Footer*/
+#footer{
+    grid-area: footer;
+    align-items: center;
+}
+.contenedor__footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 100px;
+
+}
+.footer__logo--img{
+    width: 100px;
+    height: 70px;
+}
+.footer__iconos{
+    width: 20px;
+    height: 20px;
+    margin: 5px;
+}
+.footer__cont--redes{
+    display: flex;
+    flex-direction: column;
+}
+.footer_orden--icons{
+    display: flex;
+}
+.footer__derechos1{
+    text-align: center;
+    font-size: 10px;
+}
+.footer__derechos2{
+    text-align: center;
+}
+/*Terminan estilos en Footer*/
+
+
+
+@media screen and (min-width: 900px){
+/*Inician nuestros estilos en el boddy en tamano medio 900px*/
+    #body { 
+        max-width: 900px;
+        margin: 0 auto;
+        grid-template-columns: 325px 325px 250px;
+        grid-template-rows: 86px 350px auto auto 100px;
+        grid-template-areas: "header header header" "nav nav nav"
+        "main main aside" "main main aside" "footer footer footer";
+    }
+/*Inician nuestros estilis en el main en tamano medio 900px*/
+.main__titulos--contenedor{
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    margin-top: 20px;
+}
+.contendor__card{
+    display: flex;
+    width: 280px;
+    height: 488px;
+}
+.main__contenedor--cards{
+    width: 650px;
+    display: ruby;
+}
+.card-title{
+    text-align: center;
+}
+.card-text{
+    text-align: justify;
+}
+.card-body{
+    display: flex;
+    display: inline-block;
+    justify-items: center;
+}
+    .main__cita--contenedor{ 
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    width: 250px;
+}
+.main__cita__img{
+    width: 150px;
+}
+/*Inician nuestros estilos en el aside en tamano medio 900px*/
+    #aside{ 
+        width: 250px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .aside__cita--contenedor{
+    width: 250px;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+.aside__contenedor{
+        display: flex;
+        flex-direction: column;
+        border: solid white;
+        align-items: center;
+} 
+.aside__contenedor--logo{
+        width: 250px;
+        height: 350px;
+        margin: 5px;
+        margin-top: 5px;
+}
+.aside__contenedor--logo2{
+        width: 250px;
+        height: 400px;
+        margin: 5px;
+}
+.aside__iframe{
+    width: 250px;
+    height: 200px;
+    margin-top: 20px;
+}
+.aside__contenedor--preguntas{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    height: 300px;
+    background-size: 250px 350px;
+}
+.contenedor__preguntas--text{
+    width: 250px;
+    text-align: justify;
+    margin: 0;
+    padding: 10px;
+}
+.aside__contenedor{
+    border: solid white;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+.aside__contenedor--preguntas{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    height: 350px;
+    background-image: url('../assets/images/asideOficinas2.png');
+    margin-top: 20px;
+}
+.aside__cita--text{
+    width: 250px;
+    padding: 0px 50px 30px;
+    text-align: center;
+    text-align: justify;
+    font-size: 18px;
+    font-style: italic;
+    font-family: fantasy;
+}
+.aside__cita--comillas{
+    font-size: 100px;
+}
+.contenedor__cita--img{
+    display: flex; 
+    justify-content: center;
+    font-size: 100px;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100px;
+}
+.cita__contenedor--maria{
+    display: flex; 
+    justify-content: center;
+}
+.contenedor__maria--text{
+    text-align: center;
+    margin-bottom: 20px;
+}
+/*Inician nuestros estilos en el footer tamano medio en 900px*/
+#footer{ 
+    width: 900px;
+    grid-area: footer;
+}
+}
+@media screen and (min-width: 1200px){
+/*Inician nuestros estilos en el body tamano desktop en 1200px*/
+    #body { 
+        max-width: 1200px;
+        margin: 0 auto;
+        grid-template-columns: auto;
+        grid-template-rows: 86px 650px auto auto 100px;
+        grid-template-areas: "header header header" "nav nav nav"
+        "main main main" "aside aside aside" "footer footer footer";
+    }
+/*Inician nuestros estilos en el nav*/
+.d-block{
+    height: 650px;
+}
+/*Inician nuestros estilos en el main tamano desktop en 1200px*/
+.card-body{
+    display: flex;
+    display: inline;
+    justify-items: center;
+}
+.main__cards{
+    display: flex;
+    justify-content: center;
+    width: 370px;
+}
+.contenedor__card{
+    width: 350px;
+    height: 500px;
+}
+.main__contenedor--cards{
+    display: flex;
+    display: ruby;
+    align-content: center;
+    
+}
+.card-title{
+    text-align: center;
+}
+.card-text{
+    text-align: justify;
+}
+.main__titulos--contenedor{
+    display: flex;
+    justify-content: center;
+}
+
+/*Inician nuestros estilos en el aside tamano desktop en 1200px*/
+    #aside{ 
+        width: 1200px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .aside__cita--contenedor{
+    width: 1200px;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: center;
+}
+    .aside__contenedor{
+    border: solid white;
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+}
+    .aside__contenedor--logo{
+    width: 1200px;
+    height: 600px;
+    margin: 5px;
+}
+    .aside__contenedor--logo2{
+    width: 1200px;
+    height: 600px;
+    margin: 5px;
+    margin-top: 0px;
+}
+    aside h5 {
+    text-align: center;
+    margin: 10px;
+    font-size: 40px;
+}
+    .aside__text{
+    text-align: justify;
+    padding: 10px;
+    margin: 30px;
+    font-size: 20px;
+}
+    .aside__text2{
+    text-align: justify;
+    padding: 10px;
+    margin: 30px;
+    font-size: 20px;
+}
+    .aside__agenda--bg{
+    background-color:rgba(95, 158, 160, 0.13);
+    padding-bottom: 20px;
+}
+    .aside__cita--text{
+    width: 1200px;
+    padding: 0px 50px 30px;
+    text-align: center;
+    text-align: justify;
+    font-size: 40px;
+    font-style: italic;
+    font-family: fantasy;
+}
+    .aside__cita--comillas{
+    display: flex; 
+    justify-content: center;
+    font-size: 130px;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100px;
+}
+    .aside__cita__img{
+    width: 250px;
+}
+    .cita__contenedor--maria{
+    display: flex; 
+    justify-content: center;
+}
+    .contenedor__maria--text{
+    text-align: center;
+    margin-bottom: 20px;
+}
+    .aside__contenedor--preguntas{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    height: 300px;
+    background-image: url('../assets/images/asideOficinas.png');
+    background-size: 590px 300px;
+    margin-top: 40px;
+}
+    .contenedor__preguntas{
+    font-size: 40px;
+    text-align: center;
+}
+    .contenedor__preguntas--text{
+    width: 400px;
+    text-align: justify;
+    margin: 35px;
+}
+    .aside__iframe{ /*Mapa desactivado por solicitud del cliente*/
+    display: flex;
+    border-radius: 50px;
+    width: 1200px;
+    height: 400px;
+    margin-top: 40px;
+}
+    .aside__iframe--flex{
+    display: flex;
+    justify-content: center;
+}
+.aside__contenedor--preguntas{
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    height: 500px;
+    background-image: url('../assets/images/asideOficinas.png');
+    background-size: 1200px 500px;
+    margin-top: 20px;
+    width: 1200px;
+}
+.contenedor__preguntas{
+    font-size: 40px;
+    text-align: center;
+}
+.contenedor__preguntas--text{
+    width: 1200px;
+    text-align: justify;
+    margin: 35px;
+    font-size: 25px;
+    padding: 35px;
+}
+.btn{
+    width: 200px;
+    font-size: 19px;
+}
+/*Inician nuestros estilos en el footer tamano desktop en 1200px */
+#footer{ 
+    width: 1200px;
+    grid-area: footer;
+}
+}

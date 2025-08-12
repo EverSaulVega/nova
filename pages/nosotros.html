@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova & Avant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body id="body">
+    <header id="header"><!--Aqui iniicia nuestro header-->
+        <nav class="navbar navbar-expand-lg bg-white"><!--Menu de navegacion responsivo-->
+            <div class="container-fluid">
+                <img style="width: 100px; height: 70px;" src="../assets/images/logo2.jpg" alt="Nova & Avant">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon "></span>
+            </button>
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="../index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="nosotros.html">Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicios.html">Servicios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled" aria-disabled="true">Oficina Virtual...</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav><!--Termina el menu hamburguesa-->
+    </header>
+    <nav id="nav">
+      <div id="carouselExampleDark" class="carousel carousel-dark slide col-md-12"><!--Inicio de Nuestro Carrusel en el Main-->
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="10000">
+      <img src="../assets/images/poderjudicialdelestado.jpg" class="d-block w-100" alt="poder judicial del estado">
+      <div class="carousel-caption d-none d-md-block carousel__h5--text"><!--Aplicamos css al texto en carrusel-->
+        <h5>Poder Judicial del Estado de Nuevo Leon.</h5>
+        <p>Es el encargado de impartir justicia a nivel local.</p>
+      </div>
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="../assets/images/saladeaudiencias.jpg" class="d-block w-100" alt="sala de audiencias">
+      <div class="carousel-caption d-none d-md-block carousel__h5--text"><!--Aplicamos css al texto en carrusel-->
+        <h5>Sala de audiencias del estado.</h5>
+        <p>están diseñadas para garantizar el cumplimiento de los derechos de las partes involucradas.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="../assets/images/derechoFamiliar.jpg" class="d-block w-100" alt="Juicios Orales en Mexico">
+      <div class="carousel-caption d-none d-md-block carousel__h5--text2">
+        <h5>Derecho Familiar</h5>
+        <p>Es la rama del derecho que regula las relaciones personales y patrimoniales entre los miembros de una familia.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+  <!--Fin de el carrusel del main-->
+</div>
+    </nav>
+    <main id="main">
+  <div class="main__contenedor"> 
+    <div class="main__titulos--contenedor"><!--Aqui empieza nuestro contenedor de los titulos en el main-->
+      <h3>Nuestros Servicios</h3>
+    </div>
+    <div class="main__contenedor--cards">
+    <div class="main__cards"><!--Main card Area Admnistrativa-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/areaAdministrativa.png" class="card-img-top" alt="Area administrativa">
+
+      <div class="card-body">
+        <h5 class="card-title">Área administrativa</h5>
+        <p class="card-text">El derecho administrativo es una rama fundamental que rige las relaciones con el Estado.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        Quiero saber más...
+        </button>
+        <!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Área administrativa</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        El derecho administrativo es una rama fundamental que rige las relaciones con el Estado. Conscientes de la potencial desventaja del ciudadano en estas contiendas, nuestra especialización se centra en ofrecer la más amplia protección legal contra las acciones gubernamentales, abarcando tanto el ámbito estatal como el federal..
+        <ul>
+          <li>Asistencia para la realización de trámites ante dependencias gubernamentales, tanto estatales como federales, correspondientes a la actividad empresarial</li>
+          <li>Defensa contra actos de las autoridades administrativas, mediante juicios contencioso administrativos locales y federales.</li>
+        </ul>
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Protección de Datos Personales.</li>
+            <li>Responsabilidad Administrativa por Actos de Corrupción.</li>
+            <li>Licitaciones y contratación gubernamental.</li>
+            <li>Juicios Contencioso Administrativo Local y Federal.</li>
+            <li>Amparos contra autoridades estatales y federales.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+      </div>
+  
+    <div class="main__cards"><!--Main card Area Fiscal-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/derecho-fiscal.png" class="card-img-top" alt="Area Fiscal">
+
+      <div class="card-body">
+        <h5 class="card-title">Área Fiscal</h5>
+        <p class="card-text">Ofrecemos servicios especializados para el mejoramiento de la situación fiscal de personas físicas y morales.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa2">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa2" tabindex="-1" aria-labelledby="exampleModalLabe2" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Área Fiscal</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Ofrecemos servicios especializados para el mejoramiento de la situación fiscal de personas físicas y morales. Contamos con una amplia gama de defensa ante los señalamientos y requerimientos de la autoridad sancionadora. 
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Elaboración de dictamen fiscal.</li>
+            <li>Asesoría y representación legal en asuntos relacionados con trámites ante el IMSS, INFONAVIT y SAT.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+      </div>
+        <!---->
+      </div>
+      </div>
+    
+    <div class="main__cards"><!--Main card Derecho Laboral-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/derechoLaboral.png" class="card-img-top" alt="Derecho Laboral">
+
+      <div class="card-body">
+        <h5 class="card-title">Derecho Laboral</h5>
+        <p class="card-text">La rama laboral ha experimentado un auge en los últimos años debido a las diversas reformas a la Ley Federal del Trabajo.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa3">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa3" tabindex="-1" aria-labelledby="exampleModalLabe3" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Derecho Laboral</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        La rama laboral ha experimentado un auge en los últimos años debido a las diversas reformas a la Ley Federal del Trabajo. Por ello, las personas físicas o morales que se dedican a estos rubros requieren una asesoría jurídica integral que proteja sus actividades, para que en todo momento tengan la confianza de realizarlas con tranquilidad.<br><br>
+        Proporcionamos un servicio especializado a cada cliente con el objetivo de proteger su patrimonio e incrementar la certeza jurídica para el desarrollo de su profesión sin dificultades.
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Asesoramiento en materia laboral, de manera telefónica o personal, según las necesidades de la empresa.</li>
+            <li>Representación legal ante la Junta Local de Conciliación y Arbitraje, en etapa conciliatoria o en juicio.</li>
+            <li>Revisión y elaboración de contratos laborales, individuales o colectivos.</li>
+            <li>Trato con sindicatos.</li>
+            <li>Capacitación y adiestramiento en materia laboral.</li>
+            <li>Pensiones y jubilaciones.</li>
+            <li>Finiquitos e Indemnizaciones.</li>
+            <li>Asesoramiento en la NOM-035.</li>
+            <li>Evaluación de Riesgos de Trabajo.</li>
+            <li>Sanciones y reglamento interno.</li>
+            <li>Asesoramiento en reglamento de salud e higiene.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+    </div>
+    <div class="main__cards"><!--Main card Derecho civil-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/derechoCivil.png" class="card-img-top" alt="Derecho Civil">
+
+      <div class="card-body">
+        <h5 class="card-title">Derecho Civil</h5>
+        <p class="card-text">La rama del Derecho Civil se suscita constantemente. Nos dedicamos a resolver toda controversia de manera eficaz, siendo un exponente de protección para la sociedad en general.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa4">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa4" tabindex="-1" aria-labelledby="exampleModalLabe4" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Derecho Civil</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        La rama del Derecho Civil se suscita constantemente. Nos dedicamos a resolver toda controversia de manera eficaz, siendo un exponente de protección para la sociedad en general. 
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Juicio Oral de Arrendamiento.</li>
+            <li>Asesoramiento en materia de contratos relativos a la empresa (Obras, Servicios, etc.).</li>
+            <li>Recuperación de bienes en posesión de terceros.</li>
+            <li>Respuesta a oficios emitidos por el juzgado.</li>
+            <li>Viabilidad de venta, adquisición o arrendamiento de bienes.</li>
+            <li>Juicio Hipotecario.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+    </div>
+    <div class="main__cards"><!--Main card Derecho Familiar-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/derechoFamiliar.png" class="card-img-top" alt="Derecho Familiar">
+
+      <div class="card-body">
+        <h5 class="card-title">Derecho Familiar</h5>
+        <p class="card-text">La naturaleza sensible y trascendental de los asuntos familiares los convierte en una de las áreas más recurrentes y delicadas del derecho.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa5">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa5" tabindex="-1" aria-labelledby="exampleModalLabe5" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Derecho Familiar</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        La naturaleza sensible y trascendental de los asuntos familiares los convierte en una de las áreas más recurrentes y delicadas del derecho. Por ello, contar con un asesor legal especializado y una representación jurídica eficaz es de suma importancia. En Nova & Avant, nos dedicamos a salvaguardar sus derechos y los de sus hijos, brindando un acompañamiento estratégico y humano en cada etapa del proceso."
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Pensión alimenticia.</li>
+            <li>Convivencia.</li>
+            <li>Custodia.</li>
+            <li>Divorcio.</li>
+            <li>División de la sociedad conyugal.</li>
+            <li>Separación familiar por violencia.</li>
+            <li>Reconocimiento de paternidad.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+    </div>
+    <div class="main__cards"><!--Main card Derecho Mercantil-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/derechoMercantil.png" class="card-img-top" alt="Derecho Mercantil">
+
+      <div class="card-body">
+        <h5 class="card-title">Derecho Mercantil</h5>
+        <p class="card-text">Ofrecemos asesoría en la determinación de los tipos de acuerdos mercantiles que deben establecerse entre clientes y proveedores, y en las operaciones y transacciones derivadas de una negociación.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa6">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa6" tabindex="-1" aria-labelledby="exampleModalLabe6" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Derecho Mercantil</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Ofrecemos asesoría en la determinación de los tipos de acuerdos mercantiles que deben establecerse entre clientes y proveedores, y en las operaciones y transacciones derivadas de una negociación.
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Protección de datos personales, así como acuerdos de confidencialidad y de imagen.</li>
+            <li>Contratos comerciales.</li>
+            <li>Contratos de agencia, distribución, concesión, suministros y franquicia.</li>
+            <li>Contratos de obra e industria.</li>
+            <li>Contratos de préstamo mercantil y arrendamiento financiero.</li>
+            <li>Asesoría, representación y análisis de riesgos en asuntos relacionados con títulos de crédito (cheques, pagarés, letras de cambio).</li>
+            <li>Recuperación de Cartera Vencida / Cobranza judicial y extrajudicial.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+    </div>
+    <div class="main__cards"><!--Main card Derecho Corporativo-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/derechoCorporativo.png" class="card-img-top" alt="Derecho Corporativo">
+
+      <div class="card-body">
+        <h5 class="card-title">Derecho Corporativo</h5>
+        <p class="card-text">Ofrecemos asesoría integral en la decisión de creación y modificación de sociedades, así como el gobierno o secretaría corporativa.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa7">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa7" tabindex="-1" aria-labelledby="exampleModalLabe7" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Derecho Corporativo</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Ofrecemos asesoría integral en la decisión de creación y modificación de sociedades, así como el gobierno o secretaría corporativa.
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Elaboración de actas de asamblea ordinarias como extraordinarias.</li>
+            <li>Creación, fusión, transformación, escisión, disolución y liquidación de sociedades mercantiles.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+    </div>
+    <div class="main__cards"><!--Main card Derecho Penal-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/derechoPenal.png" class="card-img-top" alt="Derecho Penal">
+
+      <div class="card-body">
+        <h5 class="card-title">Derecho Penal</h5>
+        <p class="card-text">El sistema penal mexicano ha incorporado a su legislación un tema novedoso llamado "Derecho Penal de la Empresa", que obliga a las organizaciones en todo el país a implementar programas de cumplimiento criminal para mejorar las operaciones y actividades de la empresa. </p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa8">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa8" tabindex="-1" aria-labelledby="exampleModalLabe8" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Derecho Penal</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        El sistema penal mexicano ha incorporado a su legislación un tema novedoso llamado "Derecho Penal de la Empresa", que obliga a las organizaciones en todo el país a implementar programas de cumplimiento criminal para mejorar las operaciones y actividades de la empresa, tanto a nivel interno con sus directivos y empleados, como externo con clientes y proveedores. 
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Asesoría y representación legal en denuncias o querellas ante dependencias del ministerio público estatal y federal.</li>
+            <li>Representación legal ante investigaciones por parte del agente del ministerio público.</li>
+            <li>Representación ante el Juez de Control.</li>
+            <li>Prevención de riesgos ante posible lavado de dinero.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+    </div>
+    <div class="main__cards"><!--Main card Propiedad Intelectual-->
+      <div class="card contenedor__card">
+        <img src="../assets/images/propiedadIntelectual.png" class="card-img-top" alt="Propiedad Intelectual">
+
+      <div class="card-body">
+        <h5 class="card-title">Propiedad Intelectual</h5>
+        <p class="card-text">La propiedad intelectual (PI) es una rama del derecho que protege las creaciones del intelecto humano, reconociendo derechos exclusivos a sus autores o titulares para explotarlas, transferirlas o defenderlas legalmente.</p>
+        <!-- Button trigger modal -->
+        <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModa9">
+        Quiero saber más...
+        </button>
+
+        <!-- Modal -- modificamos el "exampleModalLabel" con un numero al final para ligar la nueva tarjeta-->
+<div class="modal fade" id="exampleModa9" tabindex="-1" aria-labelledby="exampleModalLabe9" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Propiedad Intelectual</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        La propiedad intelectual (PI) es una rama del derecho que protege las creaciones del intelecto humano, reconociendo derechos exclusivos a sus autores o titulares para explotarlas, transferirlas o defenderlas legalmente.
+        <div>
+          Actividades:
+        </div>
+          <ul>
+            <li>Estudio y viabilidad de registro de marca.</li>
+            <li>Registro de marcas ante el IMPI.</li>
+            <li>Patentes y modelos de utilidad.</li>
+            <li>Diseños industriales.</li>
+            <li>Oposición de marcas y nulidades.</li>
+            <li>Licencias y cesiones de derechos.</li>
+            <li>Vigilancia y defensa de derechos de PI.</li>
+            <li>Acciones civiles, administrativas o penales por infracción.</li>
+            <li>Uso de figuras jurídicas como secreto industrial o aviso comercial.</li>
+          </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <button type="button" class="btn btn-primary">Contactanos...</button>
+      </div>
+    </div>
+  </div>
+</div>
+        <!---->
+      </div>
+      </div>
+    </div>
+    </div>
+  </div>
+    </main>
+    <aside id="aside">
+      <div class="aside__cita--contenedor"> <!--Inicio de contenedor de Cita-->
+    <div>
+    <div class="aside__cita--comillas">
+      “
+    </div>
+    <div class="aside__cita--text">
+        Que todo el que se queje con justicia, tenga un tribunal que lo ampare, lo escuché y lo proteja contra el fuerte y el arbitrario.
+    </div>
+      <div class="cita__contenedor--maria">
+        <img class="aside__cita__img" src="../assets/images/joseMaria.png" alt="">
+      </div>
+      <div class="contenedor__maria--text">Jose Maria Morelos y Pavon</div>
+    </div>
+  </div><!--Termino de cita-->
+      <div class="aside__contenedor">
+        <div>
+          <img class="aside__contenedor--logo" src="../assets/images/asideMty.png" alt="Nova & Avant">
+        </div>
+        <div class="aside__margin--contenedores">
+          <div>
+            <div><h5>Quienes Somos?</h5></div>
+          </div>
+          <div class="aside__text">
+            Nova and Avant es una firma de abogados de diversas especialidades, establecida en
+            la Ciudad de San Pedro Garza García, con presencia en toda el área metropolitana y alrededores, fundada en el 2016 por egresados de la Universidad Autónoma de
+            Nuevo León (UANL), con el objetivo de ofrecer la más amplia gama de servicios jurídicos nacionales, proporcionando
+            eficacia en cada procedimiento, siendo el mejor servicio legal en el estado que soluciona de
+            manera pronta y eficaz las necesidades del cliente. 
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="aside__agenda--bg">
+          <div><img class="aside__contenedor--logo2" src="../assets/images/oficinasNova.png" alt="oficinas Nova"></div>
+          <div>
+            <div><h5>Agenda una cita con nosotros y ven a nuetras oficinas.</h5></div>
+          </div>
+          <div class="aside__text2">
+            ¿Preocupado por su situación legal en Monterrey? No espere más. En nuestro despacho de abogados, ubicado estratégicamente en la región, contamos con la experiencia y el conocimiento para ayudarle a encontrar la solución que necesita. Agende hoy mismo su cita y dé el primer paso hacia la tranquilidad. ¡Estamos listos para escucharle y resolver su problema!
+          </div>
+          <div style="justify-content: center; display: flex;">
+            <button type="button" class="btn btn-primary jus" style="--bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+              Agenda una cita!..
+          </button></div>
+        </div>
+      </div>
+      <div>
+        <div class="aside__iframe--flex">
+          <iframe class="aside__iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3596.5634239334263!2d-100.33959992595715!3d25.65261131310679!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662bf0217441707%3A0x882273c33bbacd07!2sTORRE%20IXCO!5e0!3m2!1ses!2smx!4v1752817083077!5m2!1ses!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" frameborder="0"></iframe>
+        </div>
+      </div>
+      <div><!--Contenedor principal del area de preguntas-->
+        <div class="aside__contenedor--preguntas">
+          <div class="contenedor__preguntas">
+            ¿Preguntas?
+          </div>
+          <div class="contenedor__preguntas--text">
+            Si tienes algunas preguntas, no dudes en revisar nuestra seccion de ayuda, o bien, contactanos por correo eletronico, whatsapp o en nuestra seccion de contacto.
+          </div>
+            <button type="button" class="btn btn__2 btn-primary btn-sm">Preguntas frecuentes</button>
+          <div>          
+          </div>
+        </div>
+      </div>
+    </aside>
+    <footer id="footer">
+        <div class="contenedor__footer"><!--Este es el contenedor principal de todo el footer-->
+            <div>
+              <img class="footer__logo--img" src="../assets/images/logo2.jpg" alt="">
+            </div>
+            <div>
+              <div class="footer__derechos1">Todos los derechos reservados</div>
+              <div class="footer__derechos2">Powered by Ever Vega</div>
+            </div>
+            <div class="footer__cont--redes">
+              <div class="footer_orden--icons"> <!--Este es el contendor principal de los iconos a redes sociales -->
+                <div><img class="footer__iconos" src="../assets/icons/facebook.png" alt=""></div>
+                <div><img class="footer__iconos" src="../assets/icons/icon-x.png" alt=""></div>
+                <div><img class="footer__iconos" src="../assets/icons/instagram.png" alt=""></div>
+              </div>
+              <div class="footer_orden--icons">
+                <div><img class="footer__iconos" src="../assets/icons/messenger.png" alt=""></div>
+                <div><img class="footer__iconos" src="../assets/icons/snapchat.png" alt=""></div>
+                <div><img class="footer__iconos" src="../assets/icons/whatsapp.png" alt=""></div>
+              </div>
+            </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
